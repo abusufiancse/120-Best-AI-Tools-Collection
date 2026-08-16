@@ -52,6 +52,7 @@
 - **Veed** – দ্রুত এবং সহজ ভিডিও এডিটিং, স্বয়ংক্রিয় সাবটাইটেল।  
 - **Descript** – ভিডিওকে টেক্সটে রূপান্তর, এডিটিং এবং সাউন্ড ক্লিনআপ।  
 - **Fliki** – টেক্সট থেকে ভিডিও ও অডিও জেনারেশন।  
+- **[videos.social](https://videos.social/?utm_source=abusufiancse-120-best-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** – Turn blogs, PDFs, and prompts into editable faceless videos.  
 - **HeyGen** – বাস্তবসম্মত AI ভিডিও তৈরি।  
 - **Shuffll** – স্মার্ট ভিডিও ক্রিয়েটর।  
 - **Synthesys** – ভয়েস এবং ভিডিও কনটেন্ট তৈরি AI দিয়ে।  
